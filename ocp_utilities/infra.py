@@ -206,7 +206,7 @@ class DynamicClassCreator:
                             resource_object=self,
                             collect_pod_logs=data_collector_dict.get("collect_pod_logs", False),
                         )
-                except Exception as exception_:  # noqa: BLE001
+                except Exception as exception_:  # ruff: ignore[catch-exception-or-base-exception]
                     LOGGER.warning(
                         f"[Data collector] failed to collect data for {self.kind} {self.name}\nexception: {exception_}"
                     )

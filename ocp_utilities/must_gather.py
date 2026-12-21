@@ -88,7 +88,7 @@ def collect_must_gather(
         )
         LOGGER.success("must-gather collected")
 
-    except Exception as ex:  # noqa: BLE001
+    except Exception as ex:  # ruff: ignore[catch-exception-or-base-exception]
         LOGGER.error(
             f"Failed to run must-gather \n{ex}",
         )
